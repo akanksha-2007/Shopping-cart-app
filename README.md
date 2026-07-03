@@ -20,5 +20,7 @@ An E-Commerce Web Application built with Java, JSP, Servlets, JDBC, MySQL and Ma
 - Apache Tomcat 9
 
 ## Developer
-Akanksha
+Akanksha 
+Bhawanpreet Kaur
+Muskan
 Lamrin Tech Skills University
